@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Library Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Library Management System</h1>
+
+        <!-- Search section -->
+        <div class="search-section">
+
+            <label for="searchInput">
+                Enter Book Name:
+            </label>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Enter book name"
+            >
+
+            <button onclick="searchBook()">
+                Search Book
+            </button>
+
+            <button onclick="clearSearch()">
+                Clear
+            </button>
+
+        </div>
+
+
+        <!-- Action buttons -->
+        <div class="buttons">
+
+            <button onclick="issueBook()">
+                Issue Book
+            </button>
+
+            <button onclick="returnBook()">
+                Return Book
+            </button>
+
+            <button onclick="showAllBooks()">
+                View All Books
+            </button>
+
+        </div>
+
+
+        <!-- Message -->
+        <div id="message"></div>
+
+
+        <!-- Books table -->
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Category</th>
+                        <th>Barcode</th>
+                        <th>Book Name</th>
+                        <th>Author</th>
+                        <th>Issued</th>
+                        <th>Issue Date</th>
+                        <th>Return Date</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="bookTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
